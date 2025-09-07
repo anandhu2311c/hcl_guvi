@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+groq
+pandas
+pinecone
+langchain
+langchain-community
+pypdf2
+python-docx
+sentence-transformers
+faiss-cpu
